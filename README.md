@@ -280,7 +280,7 @@ You can schedule this Python export workflow with `cron` (Linux/macOS) or **Wind
 
 ---
 ### Author
-**Adithya Varambally** | Data Science | Berlin
+**Adithya Varambally** | Data Science | Berlin | https://adithya22-glitch.github.io/Adithya-Portfolio/
 
 ---
 
